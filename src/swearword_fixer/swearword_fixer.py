@@ -1,6 +1,6 @@
 """
 Fix Four Letter Word
-by _____ [enter your name here]
+by Mr. Winikka
 TODO: READ the README for more specific details
     * Define the following function:
         + swearword_fixer: replace all vowels in a four-letter word with corresponding symbols
@@ -10,6 +10,12 @@ TODO: READ the README for more specific details
 
 
 # Define function
+def swearword_fixer(inp):
+    """explain what it does (note you may put your pseudocode in here)
+    
+
+    """
+    return inp
 
 
 
